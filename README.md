@@ -4,7 +4,7 @@ Stadium truck racing in the mud. This repository only holds the downloads; the g
 
 **[Download the latest beta](https://github.com/Kemmey/tiny-bashers-beta/releases)**
 
-The game was called Off-road Mania RC before. The program in beta 1 still has that name; the next beta has the new one.
+There is only one version here at a time: the newest beta replaces the last one.
 
 How to install it, what to expect and where to send problems: [danskrumskrot.com](https://danskrumskrot.com/apps/tiny-bashers/windows/)
 
